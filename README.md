@@ -1,6 +1,7 @@
 # Adidas Sales Analysis Dashboard | Power BI
 
 ## 📌 Project Overview
+
 This project focuses on analyzing Adidas sales performance using Microsoft Power BI. The objective is to transform raw sales data into meaningful business insights through interactive dashboards and visualizations.
 
 The dashboard provides an overview of sales performance, product-wise sales, retailer contributions, operating profitability, regional distribution, sales methods and monthly sales trends.
@@ -172,31 +173,23 @@ The monthly summary table provides additional information about sales growth and
 
 ### Adidas Sales Overview Dashboard
 
-![Adidas Sales Overview Dashboard](Screenshots/sales_overview.png)
+![Adidas Sales Overview Dashboard](sales_overview.png)
 
 ### Product Detail Analysis Dashboard
 
-![Adidas Product Detail Analysis Dashboard](Screenshots/product_detail_analysis.png)
+![Adidas Product Detail Analysis Dashboard](product_detail_analysis.png)
 
 ---
 
-## 📁 Project Folder Structure
+## 📁 Project Files
 
-```text
-Adidas-Sales-Analysis-PowerBI/
-│
-├── README.md
-│
-├── Dashboard/
-│   └── Adidas_Sales_Analysis.pbix
-│
-├── Screenshots/
-│   ├── sales_overview.png
-│   └── product_detail_analysis.png
-│
-└── Dataset/
-    └── Adidas_Sales_Dataset.xlsx
-```
+| File Name | Description |
+|---|---|
+| README.md | Project documentation and business insights |
+| adidas sales Analysis Dashboard.pbix | Interactive Power BI dashboard |
+| adidas_us_sales_dataset.xlsx | Original Adidas sales dataset |
+| sales_overview.png | Sales overview dashboard screenshot |
+| product_detail_analysis.png | Product detail dashboard screenshot |
 
 ---
 
@@ -247,7 +240,7 @@ It reflects practical knowledge of Data Analytics, Power BI reporting, Business 
 
 ## 👨‍💻 Author
 
-**[Your Name]**
+**[Ayush Bharote]**
 
 Aspiring Data Analyst
 
@@ -255,5 +248,4 @@ Aspiring Data Analyst
 
 - GitHub: [Your GitHub Profile](https://github.com/)
 - LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/)
-
 
