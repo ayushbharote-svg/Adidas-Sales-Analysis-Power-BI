@@ -246,6 +246,6 @@ Aspiring Data Analyst
 
 **Skills:** Power BI | SQL | Python | Excel | Data Analytics
 
-- GitHub: [Your GitHub Profile](https://github.com/)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/)
+- GitHub: [https://github.com/ayushbharote-svg)
+- LinkedIn: [www.linkedin.com/in/ayush-bharote)
 
